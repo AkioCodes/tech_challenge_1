@@ -1,0 +1,12 @@
+# Ambiente virtual
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Sistema operacional
+Thumbs.db
+desktop.ini
+.DS_Store
